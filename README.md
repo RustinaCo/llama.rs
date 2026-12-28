@@ -1,5 +1,14 @@
 # rust-llama 🦀⚡
 
+[![Status: Beta](https://img.shields.io/badge/Status-Beta_Testing-f59e0b?style=for-the-badge)](https://github.com/RustinaCo/llama.rs)
+[![Rust](https://img.shields.io/badge/Built_With-Pure_Rust-b7410e?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0f766e?style=for-the-badge)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/RustinaCo/llama.rs?style=for-the-badge&logo=github&color=2563eb)](https://github.com/RustinaCo/llama.rs/stargazers)
+[![Rustina](https://img.shields.io/badge/Org-RustinaCo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RustinaCo)
+
+> [!NOTE]
+> **Beta Status:** `rust-llama` is currently in **active beta testing**. Core CPU inference, GGUF loading, and the OpenAI-compatible HTTP server work today; additional architectures and optimizations are actively being tested.
+
 **A featherweight, CPU-only LLM inference engine in pure Rust — ~1 MB static
 binary, 2 dependencies, zero C toolchain.**
 
